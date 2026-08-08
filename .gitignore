@@ -1,0 +1,13 @@
+# Secrets — ne jamais committer le .env réel (utiliser .env.example comme modèle)
+.env
+
+# Données locales Neo4j (volumes Docker gérés hors dépôt)
+data/
+logs/
+*.dump
+
+# Divers
+.DS_Store
+Presentation_Neo4j_UrbanMove_Groupe1.pptx
+Rapport_Neo4j_UrbanMove_Groupe1.docx
+Rapport_Neo4j_UrbanMove_Groupe1.pdf
